@@ -9,9 +9,6 @@ export async function getProjects() {
         .select("*")
         .order("created_at", { ascending: false });
 
-    console.log("data");
-    console.log(data);
-
 
     if (error) throw new Error(error.message);
 
